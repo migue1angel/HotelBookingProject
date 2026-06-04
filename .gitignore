@@ -1,0 +1,51 @@
+# Build outputs
+bin/
+obj/
+
+# Rider
+.idea/
+*.sln.DotSettings.user
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# EF Core Migrations (if you don't want to commit generated snapshot files)
+**/Migrations/**/ModelSnapshot.cs
+
+# Local settings and secrets
+.env
+appsettings.*.json
+
+# Logs
+*.log
+
+# NuGet packages
+*.nupkg
+.nuget/
+
+# Docker
+**/docker-compose.override.yml
+
+# JetBrains
+*.idea
+
+# Misc
+*.vsix
+
+# macOS
+*.DS_Store
+
+# User-specific files
+*.db
+
+# VS Code
+.vscode/
